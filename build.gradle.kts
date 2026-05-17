@@ -1,3 +1,5 @@
+import org.gradle.api.problems.internal.GradleCoreProblemGroup.validation
+import org.gradle.kotlin.dsl.implementation
 import org.gradle.kotlin.dsl.testImplementation
 import org.gradle.kotlin.dsl.testRuntimeOnly
 
@@ -37,6 +39,7 @@ dependencies {
     testRuntimeOnly ("org.junit.platform:junit-platform-launcher")
     implementation("org.springframework.boot:spring-boot-starter-thymeleaf")
     implementation("nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect")
+    implementation ("org.springframework.boot:spring-boot-starter-validation")
 }
 
 tasks.withType<Test> {
